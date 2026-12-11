@@ -1,0 +1,5 @@
+This source tree grants no open-source license. Obtain authorization from the relevant rights holders before redistributing project code or content.
+
+Third-party packages retain their own licenses. The npm lockfile and Go module files identify dependency versions. The frontend uses React, React DOM, React Router and Lucide React. The backend uses pgx, godotenv, Google Gen AI and Go extension libraries. Include applicable dependency notices when distributing builds.
+
+The generated practice set uses the UN Sustainable Development Goals as educational topics. External reading links belong to their respective publishers. No endorsement is claimed.

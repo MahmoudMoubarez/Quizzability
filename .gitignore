@@ -1,0 +1,88 @@
+# Secrets & Environment Files (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*credentials*.json
+*service-account*.json
+
+# Editorial CSV exports (may contain assessment keys/data)
+*.csv
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Go Binaries & Executables
+implementation/backend/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+*.suo
+*.sln
+
+# Local credentials, database snapshots and exports
+.envrc
+.netrc
+.npmrc
+*.keystore
+*.kdbx
+*.ppk
+id_rsa
+id_ed25519
+*.dump
+*.backup
+*.sqlite*
+*.db
+*.bak
+*.sql
+!**/migrations/*.sql
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.tar.gz
+*.tmp
+*.old
+*~
+/exports/
+/backups/
+/private/
+/internal-docs/
+.codex/
+.gemini/
+.claude/
+
+# Local documents and design exports
+/*.txt
+/*.docx
+/*.html
+/*_report.md
